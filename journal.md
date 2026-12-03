@@ -7,3 +7,11 @@ total_time: "~135h"
 ---
 
 [Google Slides - Research](https://docs.google.com/presentation/d/1QB08y_eZBLh7VXrDpVt95kxuB0lKkBHBGdlMyJD-kUA/edit?usp=sharing)
+
+## Month Date, Year: <title>
+
+<content>
+
+<photos>
+
+**Total time spent: Xh**

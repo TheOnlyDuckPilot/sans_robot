@@ -10,7 +10,7 @@ total_time: "~135h"
 
 ## Month Date, Year: <title>
 
-<content>dsfdsfdsfdsfds
+<content>
 
 <photos>
 

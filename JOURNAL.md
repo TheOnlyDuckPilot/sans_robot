@@ -11,8 +11,7 @@ total_time: "~135h" across team - needs to be updated to be accurate
 ## November 6th, 2026: Creation of Frame
 
 Started creating the frame. I had already had the frame built prior to this, so I modeled it after what I had built. This was the start of the CAD design in Fusion.
-Here I must add that I used a public model for the corner bracket that I 3D printed out of white PETG, [found here](https://www.printables.com/model/420879-corner-bracket-v2-optimized-for-3d-printing/files) under a (
-CC BY-NC 4.0)[https://creativecommons.org/licenses/by-nc/4.0/]
+Here I must add that I used a public model for the corner bracket that I 3D printed out of white PETG, [found here](https://www.printables.com/model/420879-corner-bracket-v2-optimized-for-3d-printing/files) under a (CC BY-NC 4.0)[https://creativecommons.org/licenses/by-nc/4.0/]
 <photos>
 
 **Total time spent: Xh**

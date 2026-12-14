@@ -52,6 +52,17 @@ Most of the work completed this session was research and measurement rather than
 <img width="845" height="697" alt="image" src="https://github.com/user-attachments/assets/97122d1c-c105-4201-aed0-d8afad727840" />
 
 
+## November 10th, 2026: Refining Wheel Dimensions 
+
+I continued comparing the CAD wheel model to the real wheel and made incremental adjustments to improve accuracy. I also added a simple axle piece and checked that the wheel dimensions were precisely proportioned and matched the actual wheel.
+
+Although not much visual progress was made, this part was important to cement that future drivetrain, and mounting work was based on was based on realistic measurements instead of doing guess-work.
+
+**Total time spent: 1.5h**
+<img width="717" height="1350" alt="image" src="https://github.com/user-attachments/assets/15454e6e-d0ee-4f25-a441-589e0c3de9dd" />
+<img width="975" height="1295" alt="image" src="https://github.com/user-attachments/assets/ae82f420-76d2-4842-89f6-bb340c457590" />
+<img width="975" height="468" alt="image" src="https://github.com/user-attachments/assets/2890a7c4-fe18-4278-8b42-651efe041bd6" />
+<img width="975" height="792" alt="image" src="https://github.com/user-attachments/assets/d23db5b6-8a0a-4d5f-935f-732bb9ddac90" />
 
 
 

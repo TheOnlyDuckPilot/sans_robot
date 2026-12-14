@@ -21,4 +21,23 @@ This was the first step towards creating the complete 3D model of the robot that
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/649881b0-b3a2-4234-94e5-3406183cbf25" />
 
 
+## November 7th, 2026: Developing the Chasses Structure
+
+I continued work on the frame assembly by adding brackets to each corner of the chassis and positioning them correctly. Because the frame structure was not perfectly rectangular, some small adjustments were required in order to make the brackets sit correctly against the frame (roughly). Obviously the CAD model won't be 100% accurate, and it reflects small human error on the final assembly.
+
+Afterwards, I added holes through the frame and began working on the wheel support plates that will eventually hold the weight and force of the axles on the bicycle wheels. Projection sketches and cut operations were used to make mounting holes for both bolts and wheel shafts.
+
+During this process I refreshed my understanding of several Fusion tools such as move, rotate, translate, projections and component organisation, and overcame several challenges such as fighting STL meshes. mesh reduction issues, and mistakes leading to yellow timeline warnings (however not critical, everything still works fine)
+
+**Total time spent: xh**
+<img width="975" height="752" alt="image" src="https://github.com/user-attachments/assets/c204c656-1e4e-47c9-8b25-a452e93cacd1" />
+<img width="975" height="874" alt="image" src="https://github.com/user-attachments/assets/07d6c500-0bec-4155-ae75-b38a47d1a998" />
+<img width="975" height="456" alt="image" src="https://github.com/user-attachments/assets/4db51cc8-e216-47cb-97b9-a61a19cce6e0" />
+<img width="975" height="493" alt="image" src="https://github.com/user-attachments/assets/f0ea17c1-80dd-4719-84be-778f767b3ede" />
+<img width="975" height="436" alt="image" src="https://github.com/user-attachments/assets/29405cd9-8d73-4aeb-ae54-1e83ec8c237f" />
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/b31dab54-e20e-4ceb-9485-ddf72b1f187b" />
+
+
+
+
 

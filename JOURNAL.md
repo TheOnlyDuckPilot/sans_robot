@@ -80,6 +80,14 @@ By the end of the session, I had mirrored the wheel assembly and added sprockets
 <img width="975" height="550" alt="image" src="https://github.com/user-attachments/assets/10df6984-1989-4399-a5c3-17f83269a97f" />
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/a0bcf2be-5c0d-4acf-a618-7aa0041892df" />
 <img width="975" height="907" alt="image" src="https://github.com/user-attachments/assets/5460eb56-a5de-42e5-ab02-ca115356f8fc" />
+<img width="975" height="589" alt="image" src="https://github.com/user-attachments/assets/5d33d7fa-6962-4658-8c80-741d1f3b3b54" />
+<img width="975" height="961" alt="image" src="https://github.com/user-attachments/assets/387f14c3-7807-45ea-aeaf-d137e370fa87" />
+<img width="975" height="830" alt="image" src="https://github.com/user-attachments/assets/5212d119-9897-4ce4-baaa-b79ac6e872eb" />
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/fe71ea99-bef9-47a8-98e3-5ec8f58f12ab" />
+<img width="723" height="656" alt="image" src="https://github.com/user-attachments/assets/32d424ad-19b3-4acd-949e-bb1257344e45" />
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/19b368a8-b4ff-4fce-b63e-378c479495e1" />
+<img width="975" height="790" alt="image" src="https://github.com/user-attachments/assets/29e9120c-265c-42e1-9b45-d58253d26689" />
+<img width="975" height="542" alt="image" src="https://github.com/user-attachments/assets/e26a545a-2f07-4417-bc30-6eb50cd519b1" />
 
 
 

@@ -29,7 +29,7 @@ Afterwards, I added holes through the frame and began working on the wheel suppo
 
 During this process I refreshed my understanding of several Fusion tools such as move, rotate, translate, projections and component organisation, and overcame several challenges such as fighting STL meshes. mesh reduction issues, and mistakes leading to yellow timeline warnings (however not critical, everything still works fine)
 
-**Total time spent: xh**
+**Total time spent: 2.5h**
 <img width="975" height="752" alt="image" src="https://github.com/user-attachments/assets/c204c656-1e4e-47c9-8b25-a452e93cacd1" />
 <img width="975" height="874" alt="image" src="https://github.com/user-attachments/assets/07d6c500-0bec-4155-ae75-b38a47d1a998" />
 <img width="975" height="456" alt="image" src="https://github.com/user-attachments/assets/4db51cc8-e216-47cb-97b9-a61a19cce6e0" />
@@ -38,6 +38,8 @@ During this process I refreshed my understanding of several Fusion tools such as
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/b31dab54-e20e-4ceb-9485-ddf72b1f187b" />
 
 
+## November 8th, 2026: Creating a Wheel Reference Model
 
+I started creating a simplified model of the bicycle wheel that will be used on the robot. Rather than reproducing every tiny detail, I aimed to just accurately represent the wheel dimensions so I could properly represent the height and size of the wheel. The wheel in question is 27.5 inches which equated to roughly 698.5 mm.
 
 

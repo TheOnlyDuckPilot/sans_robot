@@ -40,6 +40,23 @@ During this process I refreshed my understanding of several Fusion tools such as
 
 ## November 8th, 2026: Creating a Wheel Reference Model
 
-I started creating a simplified model of the bicycle wheel that will be used on the robot. Rather than reproducing every tiny detail, I aimed to just accurately represent the wheel dimensions so I could properly represent the height and size of the wheel. The wheel in question is 27.5 inches which equated to roughly 698.5 mm.
+I started creating a simplified model of the bicycle wheel that will be used on the robot. Rather than reproducing every tiny detail, I aimed to just accurately represent the wheel dimensions so I could properly represent the height and size of the wheel. The wheel in question is 27.5 inches which equated to roughly 698.5 mm. 
+
+I also spent time measuring the physical wheel and comparing those measurements to the CAD model to improve accuracy. A basic axle mock-up was added so future drivetrain components could be positioned keeping it in mind.
+
+Most of the work completed this session was research and measurement rather than actualy CAD modelling.
+
+**Total time spent: 1.0h**
+<img width="975" height="521" alt="image" src="https://github.com/user-attachments/assets/e9c69f19-f6ba-4123-a064-fb66c5425143" />
+<img width="975" height="908" alt="image" src="https://github.com/user-attachments/assets/3146a3e9-8133-4369-9763-dc127a08d166" />
+<img width="845" height="697" alt="image" src="https://github.com/user-attachments/assets/97122d1c-c105-4201-aed0-d8afad727840" />
+
+
+
+
+
+
+
+
 
 

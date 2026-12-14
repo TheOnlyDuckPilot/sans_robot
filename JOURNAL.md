@@ -65,6 +65,22 @@ Although not much visual progress was made, this part was important to cement th
 <img width="975" height="792" alt="image" src="https://github.com/user-attachments/assets/d23db5b6-8a0a-4d5f-935f-732bb9ddac90" />
 
 
+## November 13th, 2026: Drivetrain Investigation and Sprocket Mounting
+
+While reviewing the current design, I encountered a realisation that there may not be enough axle length on either side to get through the frame and reinforcement brackets. To overcome this issue, I investigated the wheel assembly and made adjustments to increase the available mounting space by adjusting the inner cone nuts and moving the axle closer to one side.
+
+I also discovered that the wheel's brake disc mounting holes have potential to be used for mounting a drive sprocket after removing the disc. After researching compatible sprockets and chains, I downloaded a [sprocket model](https://www.3dfindit.com/link/AmFapI8) and modified it to match the wheel.
+
+The sprocket bore and mounting holes were updated before creating a test print to check alignment with the real wheel. The test fit worked beautifully, allowing me to continue developing the drivetrain with these extra things made well.
+
+By the end of the session, I had mirrored the wheel assembly and added sprockets to both sides of the chassis.
+
+**Total time spent: 4.5h**
+<img width="975" height="462" alt="image" src="https://github.com/user-attachments/assets/882119a3-be99-4c01-985d-22b7083cf94c" />
+<img width="975" height="550" alt="image" src="https://github.com/user-attachments/assets/10df6984-1989-4399-a5c3-17f83269a97f" />
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/a0bcf2be-5c0d-4acf-a618-7aa0041892df" />
+<img width="975" height="907" alt="image" src="https://github.com/user-attachments/assets/5460eb56-a5de-42e5-ab02-ca115356f8fc" />
+
 
 
 

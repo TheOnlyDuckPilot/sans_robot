@@ -18,5 +18,8 @@ This was the first step towards creating the complete 3D model of the robot that
 
 **Total time spent: 3h**
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/c5341979-b669-4e8a-989c-fcceded3b5c5" />
+<img width="975" height="546" alt="image" src="https://github.com/user-attachments/assets/d68de9e6-5b62-49a6-ad11-a05972e99550" />
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/649881b0-b3a2-4234-94e5-3406183cbf25" />
+
 
 

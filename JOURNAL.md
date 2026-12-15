@@ -90,6 +90,18 @@ By the end of the session, I had mirrored the wheel assembly and added sprockets
 <img width="975" height="542" alt="image" src="https://github.com/user-attachments/assets/e26a545a-2f07-4417-bc30-6eb50cd519b1" />
 
 
+## December 1st, 2026: Electronics Planning & Recovering CAD Work
+
+After opening Fusion, I made a shocking discovery that the majority of the assembly was missing and only the frame remained. Thankfully, I was able to recover a previous version using the version history and restore the project. Still not sure what exactly caused the data to be lost in that recent save file.
+
+After recovering the design, I began developing the robot's electronics system in KiCad. I created representations of components such as the BTS7960 motor drivers and organised the drivetrain wiring. Connections were labelled and grouped to make it more legible.
+
+I also began linking connecting ESP32 signal pins to drivers and making a clearer power distribution system.
+
+**Total time spent: 3.0h**
+
+
+
 
 
 

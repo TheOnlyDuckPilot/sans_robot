@@ -88,6 +88,25 @@ By the end of the session, I had mirrored the wheel assembly and added sprockets
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/19b368a8-b4ff-4fce-b63e-378c479495e1" />
 <img width="975" height="790" alt="image" src="https://github.com/user-attachments/assets/29e9120c-265c-42e1-9b45-d58253d26689" />
 <img width="975" height="542" alt="image" src="https://github.com/user-attachments/assets/e26a545a-2f07-4417-bc30-6eb50cd519b1" />
+<img width="613" height="819" alt="image" src="https://github.com/user-attachments/assets/44f9d69d-a7c5-444c-9b85-f054c46ad253" />
+<img width="584" height="755" alt="image" src="https://github.com/user-attachments/assets/8cca6427-9fc7-43d2-880f-46987e57351c" />
+
+
+## November 18th, 2026: Frame Material Investigation
+
+We discussed possible frame materials with our DT teachers and found a beam section that could potentially be used in the final build. The dimensions were recorded and used as a reference in my CAD work as well. This wooden piece is being uses as a centre brace.
+
+I also updated the design dimensions based on what we learned during the talk.
+
+**Total time spent: 1.5h**
+ <img width="970" height="814" alt="image" src="https://github.com/user-attachments/assets/65e73fe9-c6d5-4664-9e94-bd0cc6037bc1" />
+<img width="975" height="547" alt="image" src="https://github.com/user-attachments/assets/f0fedd11-f6d3-4dea-a74a-459ab66d9dd1" />
+<img width="975" height="632" alt="image" src="https://github.com/user-attachments/assets/3a7d4243-efc0-43ae-abd2-7d6b121fcbc0" />
+<img width="975" height="707" alt="image" src="https://github.com/user-attachments/assets/e274de67-5ca7-4482-993c-c101a3909b6a" />
+<img width="975" height="707" alt="image" src="https://github.com/user-attachments/assets/3c83aa35-b359-4d04-b332-7d7363edfacc" />
+<img width="975" height="878" alt="image" src="https://github.com/user-attachments/assets/96f52d88-45b0-4eb2-bec3-e8cdcf6ff60d" />
+ <img width="844" height="850" alt="image" src="https://github.com/user-attachments/assets/29bcb868-b79d-4373-bb58-3cc8c10b89b6" />
+<img width="975" height="600" alt="image" src="https://github.com/user-attachments/assets/b90d3b6e-1f5e-47d3-ab89-3efead66d9f8" />
 
 
 ## December 1st, 2026: Electronics Planning & Recovering CAD Work

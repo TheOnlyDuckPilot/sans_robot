@@ -1,4 +1,4 @@
----
+<img width="358" height="300" alt="image" src="https://github.com/user-attachments/assets/d55991e4-8e9a-4d23-8604-3ec16de8351f" /><img width="358" height="300" alt="image" src="https://github.com/user-attachments/assets/29128fbb-47e9-402d-b71d-731ce7bf069c" />---
 title: "Sans Animatronic Robot"
 github: "https://github.com/TheOnlyDuckPilot/sans_robot"
 description: "A life sized, dual wheeled animatronic of Sans with moving joints and interactability!"
@@ -107,6 +107,45 @@ I also updated the design dimensions based on what we learned during the talk.
 <img width="975" height="878" alt="image" src="https://github.com/user-attachments/assets/96f52d88-45b0-4eb2-bec3-e8cdcf6ff60d" />
  <img width="844" height="850" alt="image" src="https://github.com/user-attachments/assets/29bcb868-b79d-4373-bb58-3cc8c10b89b6" />
 <img width="975" height="600" alt="image" src="https://github.com/user-attachments/assets/b90d3b6e-1f5e-47d3-ab89-3efead66d9f8" />
+
+
+## November 19, 2026: Motor Integration
+
+I imported a (https://grabcad.com/library/24v-dc-motor-my1016z-1)[MY1016Z motor model] into the assembly and began placing it relative to the drivetrain. Measured the sprocket dimensions and adjusted the motor location to improve alignment with the sprocket on the wheel.
+
+Several small adjustments were made throughout the session while checking clearances and estimating how the finished chain might be installed.
+
+Although the placement is still only an approximation, the overall layout is still much easier visualised now.
+
+**Total time spent: 2.0h**
+<img width="361" height="230" alt="image" src="https://github.com/user-attachments/assets/6da682be-892f-4d30-9c5f-d1abe5e91c04" />
+<img width="386" height="331" alt="image" src="https://github.com/user-attachments/assets/d1cacc87-16f8-4e16-862e-0cc1683d7e86" />
+<img width="427" height="250" alt="image" src="https://github.com/user-attachments/assets/23199eee-0438-49e9-b04f-bedf49a5ce85" />
+<img width="334" height="210" alt="image" src="https://github.com/user-attachments/assets/1d17cfc9-489e-4d38-b321-8c8a5938ef1a" />
+<img width="246" height="291" alt="image" src="https://github.com/user-attachments/assets/7623ada5-483e-4119-93a0-7dc64f90f5f6" />
+<img width="246" height="291" alt="image" src="https://github.com/user-attachments/assets/072e8b3a-b6a9-4f44-a8e7-a2d3018ecc1e" />
+<img width="524" height="383" alt="image" src="https://github.com/user-attachments/assets/259fef23-ff67-4af7-9eb5-97fd01f71b66" />
+<img width="500" height="258" alt="image" src="https://github.com/user-attachments/assets/c0193a25-ac42-4584-91ef-f8b313282317" />
+<img width="500" height="258" alt="image" src="https://github.com/user-attachments/assets/17314c62-8611-42e3-b0e4-42cb1d1e213e" />
+<img width="505" height="319" alt="image" src="https://github.com/user-attachments/assets/f53723f7-6e98-4ca7-a392-320ccd235818" />
+
+
+## November 22nd, 2026: Internal Supports
+
+I started developing the internal support structure of the chassis. I added wooden support structures inside the frame and aligned them using centre lines and construction lines.
+
+The supports were created as separate components so they can be modified more easily, thought I might just combine them with the overall frame structure.
+
+These supports will likely get changed as the project progresses, especially the building phase, but adding them still helped me think about how loads will be distributed.
+
+**Total time spent: 2.0h**
+<img width="1529" height="863" alt="image" src="https://github.com/user-attachments/assets/514a28e6-0eda-4e22-8473-a207966cc9d9" />
+<img width="344" height="235" alt="image" src="https://github.com/user-attachments/assets/ca0cbf6a-454f-46dc-b23f-f90ec3dbeefd" />
+<img width="434" height="202" alt="image" src="https://github.com/user-attachments/assets/bb394185-ef8f-48d2-b335-b9674dda306a" />
+<img width="334" height="733" alt="image" src="https://github.com/user-attachments/assets/6f371bed-3782-4bd8-ab55-6513174c6bf0" />
+<img width="472" height="233" alt="image" src="https://github.com/user-attachments/assets/8165bde7-9e3c-4a91-a5cb-cd0cd2f403ea" />
+<img width="400" height="331" alt="image" src="https://github.com/user-attachments/assets/188c8c96-067e-45d2-8e3b-307397b80a53" />
+
 
 
 ## December 1st, 2026: Electronics Planning & Recovering CAD Work

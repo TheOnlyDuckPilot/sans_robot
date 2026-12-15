@@ -1,4 +1,4 @@
-<img width="358" height="300" alt="image" src="https://github.com/user-attachments/assets/d55991e4-8e9a-4d23-8604-3ec16de8351f" /><img width="358" height="300" alt="image" src="https://github.com/user-attachments/assets/29128fbb-47e9-402d-b71d-731ce7bf069c" />---
+---
 title: "Sans Animatronic Robot"
 github: "https://github.com/TheOnlyDuckPilot/sans_robot"
 description: "A life sized, dual wheeled animatronic of Sans with moving joints and interactability!"

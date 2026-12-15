@@ -1,6 +1,9 @@
 ---
 title: "Sans Animatronic Robot"
-
+github: "https://github.com/TheOnlyDuckPilot/sans_robot"
+description: "A life sized, dual wheeled animatronic of Sans with moving joints and interactability!"
+created_at: "06/11/26"
+total_time: "xh"
 ---
 
 [Google Slides - Research](https://docs.google.com/presentation/d/1QB08y_eZBLh7VXrDpVt95kxuB0lKkBHBGdlMyJD-kUA/edit?usp=sharing)
@@ -136,7 +139,6 @@ The supports were created as separate components so they can be modified more ea
 These supports will likely get changed as the project progresses, especially the building phase, but adding them still helped me think about how loads will be distributed.
 
 **Total time spent: 2.0h**
-<img width="1529" height="863" alt="image" src="https://github.com/user-attachments/assets/514a28e6-0eda-4e22-8473-a207966cc9d9" />
 <img width="344" height="235" alt="image" src="https://github.com/user-attachments/assets/ca0cbf6a-454f-46dc-b23f-f90ec3dbeefd" />
 <img width="434" height="202" alt="image" src="https://github.com/user-attachments/assets/bb394185-ef8f-48d2-b335-b9674dda306a" />
 <img width="334" height="733" alt="image" src="https://github.com/user-attachments/assets/6f371bed-3782-4bd8-ab55-6513174c6bf0" />
@@ -154,7 +156,31 @@ After recovering the design, I began developing the robot's electronics system i
 I also began linking connecting ESP32 signal pins to drivers and making a clearer power distribution system.
 
 **Total time spent: 3.0h**
+<img width="975" height="696" alt="image" src="https://github.com/user-attachments/assets/1c45185d-9ddc-41c0-b43b-612222b214a2" />
+<img width="975" height="1140" alt="image" src="https://github.com/user-attachments/assets/50b42b73-70bc-4ed3-b8ed-7197d3002747" />
+<img width="941" height="849" alt="image" src="https://github.com/user-attachments/assets/b5379a05-383d-4b92-9e88-d719567b4f51" />
+<img width="742" height="716" alt="image" src="https://github.com/user-attachments/assets/54dfefbe-6846-459b-b856-9dcf8feec180" />
+<img width="975" height="735" alt="image" src="https://github.com/user-attachments/assets/705fb3e9-960a-4ef2-a7ab-037d3961e7e3" />
+<img width="727" height="786" alt="image" src="https://github.com/user-attachments/assets/a7da4e7b-acb0-4dd0-91d7-7f5189e1ebc7" />
 
+
+## December 2nd, 2026: Strength Improvements and PSU Layout
+
+I continued refining the internal support structure and was considering whether the current supports would be strong enough for the final thing. Possible reinforcements might be needed such as larger wooden pieces and triangular bracing for future testing.
+
+I also created a cuboid as a placeholder model representing the power supply and added it into the assembly. This helped me visualise how major electrical components may fit within the space.
+
+Finally, I made some cosmetic improvements to the wheel model to give it a more rounded look and represent the real thing better.
+
+**Total time spent: 2.0h**
+<img width="403" height="338" alt="image" src="https://github.com/user-attachments/assets/474a2957-e745-4ea0-b313-113940d6a41c" />
+<img width="488" height="446" alt="image" src="https://github.com/user-attachments/assets/a48c181a-ffb1-4746-a0df-88fe20c1c2e0" />
+<img width="975" height="238" alt="image" src="https://github.com/user-attachments/assets/a7bfffa4-eb98-4a25-8d1a-a7cc9f3b7b94" />
+<img width="393" height="219" alt="image" src="https://github.com/user-attachments/assets/01716348-f6c0-42c2-850e-608d63c6b796" />
+<img width="334" height="309" alt="image" src="https://github.com/user-attachments/assets/c2487a44-4e7e-4a6d-835e-0009106e367f" />
+<img width="614" height="508" alt="image" src="https://github.com/user-attachments/assets/2935b8b6-c4d8-4309-b84f-d4998d5e8df6" />
+<img width="431" height="493" alt="image" src="https://github.com/user-attachments/assets/a52b2f3a-c506-42bd-8747-9a377a59a684" />
+<img width="281" height="401" alt="image" src="https://github.com/user-attachments/assets/6ee9275d-912a-40c1-89c6-a2df958cdf3e" />
 
 
 

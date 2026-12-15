@@ -21,7 +21,7 @@ This was the first step towards creating the complete 3D model of the robot that
 <img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/649881b0-b3a2-4234-94e5-3406183cbf25" />
 
 
-## November 7th, 2026: Developing the Chasses Structure
+## November 7th, 2026: Developing the Chassis Structure
 
 I continued work on the frame assembly by adding brackets to each corner of the chassis and positioning them correctly. Because the frame structure was not perfectly rectangular, some small adjustments were required in order to make the brackets sit correctly against the frame (roughly). Obviously the CAD model won't be 100% accurate, and it reflects small human error on the final assembly.
 

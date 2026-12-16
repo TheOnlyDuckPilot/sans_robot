@@ -27,7 +27,7 @@ I continued work on the frame assembly by adding brackets to each corner of the 
 
 Afterwards, I added holes through the frame and began working on the wheel support plates that will eventually hold the weight and force of the axles on the bicycle wheels. Projection sketches and cut operations were used to make mounting holes for both bolts and wheel shafts.
 
-During this process I refreshed my understanding of several Fusion tools such as move, rotate, translate, projections and component organisation, and overcame several challenges such as fighting STL meshes. mesh reduction issues, and mistakes leading to yellow timeline warnings (however not critical, everything still works fine)
+During this process I refreshed my understanding of several Fusion tools such as move, rotate, translate, projections and component organisation, and overcame several challenges such as fighting STL meshes. Mesh reduction issues, and mistakes leading to yellow timeline warnings (however not critical, everything still works fine)
 
 **Total time spent: 2.5h**
 <img width="975" height="752" alt="image" src="https://github.com/user-attachments/assets/c204c656-1e4e-47c9-8b25-a452e93cacd1" />

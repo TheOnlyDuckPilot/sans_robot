@@ -1,1 +1,44 @@
-s
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+"1/2"" by 1/8"" Chain",Part,1,8.00,8.00,https://www.amazon.com/gp/product/B0089WXYHW/ref=ox_sc_act_image_11?smid=A2XZ7JICGUQ1CX&psc=1,Amazon,Grant,"Schwinn, 112 Links, Bicycle"
+Masterlinks,Part,10,0.619,6.19,https://www.amazon.com/gp/product/B0G139DP5P/ref=ox_sc_act_image_9?smid=A37931OPRJSX9R&psc=1,Amazon,Grant,"Pack of 10, We need 2-4"
+Chain Breaker Tool,Part,1,8.00,8.00,https://www.amazon.com/gp/product/B0179JC31I/ref=ox_sc_act_image_10?smid=A3JTMWXGJXTE25&psc=1,Amazon,Grant,Only if you don't have one
+MY1016Z2,Part,2,50.00,100.00,https://www.amazon.com/gp/product/B0D6V78SMG/ref=ox_sc_act_image_12?smid=A15GNHST7KG47K&psc=1,Amazon,Grant,"24V 250W, Internal Reduction"
+BTS7960 Modules,Part,2,6.00,12.00,https://www.amazon.com/gp/product/B0HDN2CVXZ/ref=ox_sc_act_image_13?smid=AU4TXAILM0ZZY&psc=1,Amazon,Grant,Pack of 2
+40A Breaker,Part,1,7.00,7.00,https://www.amazon.com/gp/product/B0HMHNK6GK/ref=ox_sc_act_image_1?smid=A3PH2N238IRQVY&psc=1,Amazon,Grant,24V
+Terminal Blocks,Part,2,4.995,9.99,https://www.amazon.com/gp/product/B0D5Y2XRD8/ref=ox_sc_act_image_7?smid=A3V45BR951PJGP&psc=1,Amazon,Grant,"45A, 2 Sets 6 Positions. 24V and 5V Distribution"
+24V to 5V Buck Converter,Part,1,11.59,11.59,https://www.amazon.com/gp/product/B09X1ZGR38/ref=ox_sc_act_image_15?smid=A31POUDF2NHFKC&psc=1,Amazon,Grant,15A
+12AWG Wire,Part,1,9.98,9.98,https://www.amazon.com/gp/product/B0D969GPVS/ref=ox_sc_act_image_8?smid=A2KDP12O8UI0AU&psc=1,Amazon,Grant,"Silicone, Stranded, TINNED COPPER (not CCA), 20FT"
+MG996R,Part,6,3.3333,19.9998,https://www.amazon.com/gp/product/B0D7PZSBQZ/ref=ox_sc_act_image_14?smid=A19FRW2DHVT2CC&psc=1,Amazon,Grant,Pack of 6
+Amazon Shipping,Shipping,1,0.00,0.00,,Amazon,Grant,· Free over 60USD
+Amazon Import Charge,Tax or fee,1,54.97,54.97,,Amazon,Grant,Import fee to Oman
+PSU 24V 1000W,Part,1,62.00,62.00,https://www.amazon.com/gp/product/B0FCSBFQGD/ref=ox_sc_act_image_16?smid=A2QJRKWT0U76FU&psc=1,Amazon,Paying myself,Vayalt
+Fuses+Holders,Part,1,8.00,8.00,https://www.amazon.com/gp/product/B0CL7MLY6T/ref=ox_sc_act_image_6?smid=A1VWL80W3ID0OY&psc=1,Amazon,Paying myself,"4 Holders, Fuse assortment (2 for motor 1 for 5V)"
+DS3218MG,Part,3,13.66,40.98,https://www.amazon.com/gp/product/B01N0XZOZU/ref=ox_sc_act_image_1?smid=A1L550QEP2LVNB&psc=1,Amazon,Paying myself,Buying Three Individually since no 3 packs available
+Spring Assortment,Part,1,9.00,9.00,https://www.amazon.com/gp/product/B0BWHZFTZK/ref=ox_sc_act_image_4?smid=A68J46NETMDFM&psc=1,Amazon,Paying myself,For aiding arms in lift
+Cooling Fans,Part,4,1.50,6.00,https://www.amazon.com/gp/product/B0D5Q54183/ref=ox_sc_act_image_5?smid=A3CX4TQNUXMB0L&psc=1,Amazon,Paying myself,"80mm, 5V Pack of 4"
+Small Power Bank,Local store,1,10.00,10.00,,,Paying myself,Handheld Controller
+Foamboard,Local store,10,2.00,20.00,,,Paying myself,"For Body, Provisional"
+Crimping Kit,Part,1,10.00,10.00,https://www.amazon.com/gp/product/B0H79Y4CWB/ref=ox_sc_act_image_1?smid=A1LMN0F953SDVL&psc=1,Amazon,Paying myself,Connecting Wires Without Soldering
+Flux,Part,1,10.00,10.00,https://www.amazon.com/gp/product/B01MU7TQV8/ref=ox_sc_act_image_3?smid=A1L550QEP2LVNB&psc=1,Amazon,Paying myself,60ml
+30M Lead,Part,1,27.71,27.71,https://oman.microless.com/product/hassan-single-socket-universal-extension-30m-cable-length-13a-amperage-heavy-duty-power-outlet-extended-cord-250-volts-for-indoor-and-outdoor-places-simple-and-practical-single30m/?offer_id=148505,Microless,Paying myself,Microless
+Microless Shipping,Shipping,1,16.30,16.30,,Microless,Paying myself,N/A
+Microless Import Charge,Tax or fee,1,1.39,1.39,,Microless,Paying myself,N/A
+Wooden Chassis,Local store,1,20.00,20.00,,,Already own,Estimated Wood Cost
+Bicycle Rims,Part,2,60.00,120.00,,,Already own,Better salvaged
+Tires/Tubes,Part,2,20.00,40.00,,,Already own,Better with salavaged rims
+Casters,3D printed,2,0.00,0.00,,,Already own,3D print or salvage
+Motor Mounting Stuff,Part,2,5.00,10.00,,,Already own,DT Workshop Fabricated
+Sprockets,3D printed,2,0.00,0.00,,,Already own,Custom Designed
+Chain Guards,3D printed,2,0.00,0.00,,,Already own,3D printed/acrylic cut
+16AWG Wire,Part,1,3.00,3.00,,,Already own,DT Workshop. Or similar model
+Cable Strain Relief,3D printed,1,0.00,0.00,,,Already own,Various placements
+Electronics Enclosure,3D printed,1,0.00,0.00,,,Already own,Going to use 3D printed or Acrylic
+ESP32,Part,2,10.00,20.00,,,Already own,Devkit V1
+Arduino Pro Micro,Part,1,5.00,5.00,,,Already own,For extra pins
+Resistors,Part,1,3.00,3.00,,,Already own,Misc. Resistors. Get a cheap kit
+Misc. Buttons for Controller,Part,4,0.10,0.40,,,Already own,"6mm tactile switches, etc"
+Controller Enclosure,3D printed,1,0.00,0.00,,,Already own,Printed
+Filament,Part,1,15.00,15.00,,,Already own,1KG of PETG should get you through the whole thing
+BC337 Transitor,Part,2,0.10,0.20,,,Already own,For LEDs
+Total,,,,705.6998,,,,
+Grant total,,,,247.7198,,,,

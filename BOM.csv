@@ -5,8 +5,8 @@ Chain Breaker Tool,Part,1,8.00,8.00,https://www.amazon.com/gp/product/B0179JC31I
 MY1016Z2,Part,2,50.00,100.00,https://www.amazon.com/gp/product/B0D6V78SMG/ref=ox_sc_act_image_12?smid=A15GNHST7KG47K&psc=1,Amazon,Grant,"24V 250W, Internal Reduction"
 BTS7960 Modules,Part,2,6.00,12.00,https://www.amazon.com/gp/product/B0HDN2CVXZ/ref=ox_sc_act_image_13?smid=AU4TXAILM0ZZY&psc=1,Amazon,Grant,Pack of 2
 40A Breaker,Part,1,7.00,7.00,https://www.amazon.com/gp/product/B0HMHNK6GK/ref=ox_sc_act_image_1?smid=A3PH2N238IRQVY&psc=1,Amazon,Grant,24V
-Terminal Blocks,Part,2,4.995,9.99,https://www.amazon.com/gp/product/B0D5Y2XRD8/ref=ox_sc_act_image_7?smid=A3V45BR951PJGP&psc=1,Amazon,Grant,"45A, 2 Sets 6 Positions. 24V and 5V Distribution"
-24V to 5V Buck Converter,Part,1,11.59,11.59,https://www.amazon.com/gp/product/B09X1ZGR38/ref=ox_sc_act_image_15?smid=A31POUDF2NHFKC&psc=1,Amazon,Grant,15A
+Terminal Blocks,Part,1,8.00,8.00,https://www.amazon.com/gp/product/B0HBWHFTQV/ref=ewc_pr_img_1?smid=ASXGBI7BAQPWY&psc=1,Amazon,Grant,5Pcs. we need 3-4
+24V to 5V Buck Converter,Part,2,7.50,15.00,https://www.amazon.com/gp/product/B09X1ZGR38/ref=ox_sc_act_image_15?smid=A31POUDF2NHFKC&psc=1,Amazon,Grant,15A
 12AWG Wire,Part,1,9.98,9.98,https://www.amazon.com/gp/product/B0D969GPVS/ref=ox_sc_act_image_8?smid=A2KDP12O8UI0AU&psc=1,Amazon,Grant,"Silicone, Stranded, TINNED COPPER (not CCA), 20FT"
 MG996R,Part,6,3.3333,19.9998,https://www.amazon.com/gp/product/B0D7PZSBQZ/ref=ox_sc_act_image_14?smid=A19FRW2DHVT2CC&psc=1,Amazon,Grant,Pack of 6
 Amazon Shipping,Shipping,1,0.00,0.00,,Amazon,Grant,· Free over 60USD
@@ -40,5 +40,5 @@ Misc. Buttons for Controller,Part,4,0.10,0.40,,,Already own,"6mm tactile switche
 Controller Enclosure,3D printed,1,0.00,0.00,,,Already own,Printed
 Filament,Part,1,15.00,15.00,,,Already own,1KG of PETG should get you through the whole thing
 BC337 Transitor,Part,2,0.10,0.20,,,Already own,For LEDs
-Total,,,,705.6998,,,,
-Grant total,,,,247.7198,,,,
+Total,,,,707.1198,,,,
+Grant total,,,,249.1398,,,,
